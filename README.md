@@ -16,5 +16,3 @@ It runs on PRs (including Dependabot PRs) and on merges to `main`.
 ## Dependabot
 
 Dependabot watches the `FROM wordpress:latest@sha256:...` digest in `Dockerfile` and will open a PR when the digest changes.
-
-If GitHub "Allow auto-merge" is enabled for the repo, Dependabot PRs are auto-approved and set to auto-merge once required checks pass.
