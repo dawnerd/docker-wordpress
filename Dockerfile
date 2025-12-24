@@ -1,4 +1,4 @@
-FROM wordpress:latest@sha256:c6c44891a684b52c0d183d9d1f182dca1e16d58711670a4d973e9625d903efb3
+FROM wordpress:latest@sha256:3655391d4ecab1fcdbf80a83fe2b9f473ccb90797dc3ea9739ef6ad63b146bad
 
 RUN set -eux; \
     apt-get update; \
